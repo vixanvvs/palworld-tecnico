@@ -22,9 +22,9 @@ Eclosionas una tanda de huevos, pulsas una tecla y los Pals van entrando solos e
 | `F6` | Estado: modo, Pals en cola y huecos libres. |
 | `F7` | Deshacer: saca de la cola el último Pal añadido, si todavía no ha entrado. |
 | `F9` | Cambia entre modo **manual** y **auto**. |
-| `Insert` | Diagnóstico: escribe en el log de UE4SS el estado de cintas y cola. |
+| `Fin` | Diagnóstico: escribe en el log de UE4SS el estado de cintas y cola. |
 
-Todas se pueden cambiar en `Scripts/config.lua`.
+Todas se pueden cambiar en `Scripts/config.lua`. Mira [TECLAS.md](../TECLAS.md) para ver todas las teclas de Palworld Técnico y de UE4SS juntas.
 
 ## Modos
 
@@ -58,13 +58,13 @@ Además, el mod solo usa cintas a menos de `distancia_max_m` (100 m por defecto)
    ```
    Si tu UE4SS no tiene carpeta `ue4ss`, cópiala en `Win64\Mods\`.
 4. Comprueba que existe `...\Mods\PalCintaAuto\Scripts\main.lua` y `...\Mods\PalCintaAuto\enabled.txt`.
-5. Arranca el juego. En el log de UE4SS (`ue4ss\UE4SS.log`) debe aparecer `[PalCintaAuto] v1.0.0 cargado`.
+5. Arranca el juego. En el log de UE4SS (`ue4ss\UE4SS.log`) debe aparecer `[PalCintaAuto] v1.0.1 cargado`.
 
 > ⚠️ **El despiece es permanente.** Haz una copia de tu partida (`%LOCALAPPDATA%\Pal\Saved\SaveGames`) antes de usarlo por primera vez. Si quieres comprobar primero que detecta bien tus Pals, pon `modo_prueba = true`: así solo avisa de lo que haría.
 
 ## Problemas conocidos
 
-- **No veo la animación ni los objetos:** revisa que no tengas otra cinta más cerca o dentro del radio de `distancia_max_m` en otra base. Pulsa `Insert` y mira en el log a qué distancia está cada cinta.
+- **No veo la animación ni los objetos:** revisa que no tengas otra cinta más cerca o dentro del radio de `distancia_max_m` en otra base. Pulsa `Fin` y mira en el log a qué distancia está cada cinta.
 - **Los Pals no entran:** pulsa `F6`. Si no hay huecos libres, esperan en la cola. Si la cinta libre más cercana está demasiado lejos, el mod te avisa en el chat.
 
 ## Detalles técnicos
