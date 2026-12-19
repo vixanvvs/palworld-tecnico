@@ -1,5 +1,5 @@
 -- ============================================================
---  PalCintaAuto v1.0.0  ·  parte de "Palworld Técnico"
+--  PalCintaAuto v1.0.1  ·  parte de "Palworld Técnico"
 --  Cola automática para la Cinta de despiece Pal.
 --
 --  Envía Pals recién eclosionados a una cola que alimenta la
@@ -27,7 +27,7 @@ def("tecla_enviar", "F5")
 def("tecla_estado", "F6")
 def("tecla_deshacer", "F7")
 def("tecla_modo", "F9")
-def("tecla_diagnostico", "INS")
+def("tecla_diagnostico", "END")
 def("ventana_segundos", 180)
 def("distancia_max_m", 100)
 def("intervalo_cola_ms", 2000)
@@ -524,6 +524,6 @@ LoopAsync(cfg.intervalo_cola_ms, function()
     return false
 end)
 
-log(string.format("v1.0.0 cargado en modo %s. %s envía · %s estado · %s deshacer · %s modo · %s diagnóstico%s",
+log(string.format("v1.0.1 cargado en modo %s. %s envía · %s estado · %s deshacer · %s modo · %s diagnóstico%s",
     modoAuto and "AUTO" or "MANUAL", cfg.tecla_enviar, cfg.tecla_estado, cfg.tecla_deshacer,
     cfg.tecla_modo, cfg.tecla_diagnostico, cfg.modo_prueba and " · MODO PRUEBA ACTIVO" or ""))

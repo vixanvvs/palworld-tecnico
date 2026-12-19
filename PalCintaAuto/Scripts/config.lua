@@ -12,12 +12,13 @@ return {
     -- Útil la primera vez para comprobar que detecta bien tus Pals.
     modo_prueba = false,
 
-    -- Teclas (nombres de UE4SS: F5, F6, INS, NUM_ONE...)
+    -- Teclas (nombres de UE4SS: F5, F6, END, NUM_ONE...). Antes de cambiar una,
+    -- mira TECLAS.md para no pisar otra de Palworld Técnico o de UE4SS.
     tecla_enviar      = "F5",   -- envía a la cola el último Pal eclosionado (repite para los anteriores)
     tecla_estado      = "F6",   -- muestra el modo, la cola y los huecos libres
     tecla_deshacer    = "F7",   -- saca de la cola el último Pal añadido (si aún no ha entrado)
     tecla_modo        = "F9",   -- cambia entre manual y auto
-    tecla_diagnostico = "INS",  -- escribe en el log de UE4SS el estado de cintas y cola
+    tecla_diagnostico = "END",  -- (Fin) escribe en el log de UE4SS el estado de cintas y cola
 
     -- Segundos tras la eclosión durante los que tecla_enviar puede enviar ese Pal.
     ventana_segundos = 180,
