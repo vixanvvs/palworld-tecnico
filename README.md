@@ -13,14 +13,15 @@ Un mod entra en Palworld Técnico si cambia **cuántos pasos** te cuesta hacer a
 
 | Mod | Qué hace | Estado |
 |---|---|---|
-| [PalCintaAuto](PalCintaAuto/) | Cola automática para la Cinta de despiece Pal: envías los Pals recién eclosionados con una tecla y entran solos según se liberan huecos. | v1.0.0 |
+| [PalCintaAuto](PalCintaAuto/) | Cola automática para la Cinta de despiece Pal: envías los Pals recién eclosionados con una tecla y entran solos según se liberan huecos. | v1.0.1 |
+| [PalCamaraLibre](PalCamaraLibre/) | Cámara libre con velocidad ajustable y HUD oculto, para grabar cinemáticas. | v1.0.0 |
 
 ## Requisitos generales
 
 - Palworld 1.0 en PC (Steam).
 - [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) compatible con tu versión del juego.
 
-Las instrucciones de cada mod están en su carpeta.
+Las instrucciones de cada mod están en su carpeta. Las teclas de todos los mods, sin solapamientos, están en [TECLAS.md](TECLAS.md).
 
 ## Créditos
 
